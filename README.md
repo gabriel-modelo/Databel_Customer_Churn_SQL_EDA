@@ -5,6 +5,6 @@ An exploratory data analysis project using PostgreSQL
 The dataset used in this project is from Power BI in Datacamp
 
 The header rows syntax is modified to be more SQL-friendly using Microsoft Excel using the formula 
-'''excel
+```excel
 =LOWER(SUBSTITUTE(A2," ","_"))
-'''
+```
